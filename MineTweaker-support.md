@@ -1,4 +1,7 @@
-## MineTweaker Support
+## Supported recipes types
+These are the names of the functions you can use in MineTweaker scripts.
+`IItemStack` is a item/block name: `<modName:itemName:meta>`
+IIngredient is a oredictionary entry: `<ore:oreName>`
 
 ### Campfire
 
