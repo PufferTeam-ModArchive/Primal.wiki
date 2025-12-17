@@ -1,6 +1,6 @@
 ## MineTweaker Support
 
-### Campfire: 
+### Campfire
 
 - mods.primal.addCampfireRecipe(IItemStack output, IIngredient input)
 - mods.primal.removeCampfireRecipe(IItemStack output, IIngredient input)
