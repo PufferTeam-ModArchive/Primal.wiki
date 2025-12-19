@@ -24,3 +24,10 @@ These are the names of the functions you can use in MineTweaker scripts.
 
 - mods.primal.addTanningRecipe(IItemStack output, IIngredient input)
 - mods.primal.removeTanningRecipe(IItemStack output, IIngredient input)
+
+### Barrel
+- mods.primal.addBarrelRecipe(IItemStack output, ILiquidStack outputLiquid, IItemStack input, ILiquidStack inputLiquid)
+- mods.primal.addBarrelRecipe(IItemStack output, ILiquidStack outputLiquid, IItemStack input, ILiquidStack inputLiquid, int processingTime)
+
+- mods.primal.removeBarrelRecipe(IItemStack output, ILiquidStack outputLiquid, IItemStack input, ILiquidStack inputLiquid)
+- mods.primal.removeBarrelRecipe(IItemStack output, ILiquidStack outputLiquid, IItemStack input, ILiquidStack inputLiquid, int processingTime)
