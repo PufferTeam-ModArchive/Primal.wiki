@@ -7,10 +7,12 @@ These are the names of the functions you can use in MineTweaker scripts.
 
 ### Knapping
 
+Types
 - mods.primal.registerKnappingType(String name, IItemStack item)
 - mods.primal.registerKnappingType(String name, IItemStack item, boolean needsKnife)
 - mods.primal.registerKnappingType(String name, IItemStack item, boolean needsKnife, String sound, float pitch)
 
+Recipes
 - mods.primal.addKnappingRecipe(String type, IItemStack output, String... rows)
 - mods.primal.removeKnappingRecipe(String type, IItemStack output, String... rows)
 
