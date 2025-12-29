@@ -5,6 +5,15 @@ These are the names of the functions you can use in MineTweaker scripts.
 
 **IIngredient** is a oredictionary entry: `<ore:oreName>`
 
+### Knapping
+
+- mods.primal.registerKnappingType(String name, IItemStack item)
+- mods.primal.registerKnappingType(String name, IItemStack item, boolean needsKnife)
+- mods.primal.registerKnappingType(String name, IItemStack item, boolean needsKnife, String sound, float pitch)
+
+- mods.primal.addKnappingRecipe(String type, IItemStack output, String... rows)
+- mods.primal.removeKnappingRecipe(String type, IItemStack output, String... rows)
+
 ### Campfire
 
 - mods.primal.addCampfireRecipe(IItemStack output, IIngredient input)
