@@ -21,6 +21,11 @@ Recipes
 - mods.primal.addCampfireRecipe(IItemStack output, IIngredient input)
 - mods.primal.removeCampfireRecipe(IItemStack output, IIngredient input)
 
+### Quern
+
+- mods.primal.addQuernRecipe(IItemStack output, IIngredient input)
+- mods.primal.removeQuernRecipe(IItemStack output, IIngredient input)
+
 ### Chopping Log
 
 - mods.primal.addChoppingLogRecipe(IItemStack output, IIngredient input)
