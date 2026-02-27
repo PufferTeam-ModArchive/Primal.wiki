@@ -1,11 +1,11 @@
 ## Supported recipes types
 These are the names of the functions you can use in MineTweaker scripts.
 
-**IItemStack** is a item/block name: `<modName:itemName:meta>`
+**IItemStack** is a item/block name: `<modName:itemName:meta>` ex. <minecraft:diamond>
 
-**IIngredient** is a oredictionary entry: `<ore:oreName>`
+**IIngredient** is a oredictionary entry: `<ore:oreName>` ex. <ore:ingotIron>
 
-**ILiquidStack** is a fluid name: `<liquid:fluidName:amount>`
+**ILiquidStack** is a fluid name: `<liquid:fluidName:amount>` ex. <liquid:molten_copper>
 
 ### Knapping
 
