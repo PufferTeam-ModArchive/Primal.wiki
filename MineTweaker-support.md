@@ -5,6 +5,8 @@ These are the names of the functions you can use in MineTweaker scripts.
 
 **IIngredient** is a oredictionary entry: `<ore:oreName>`
 
+**ILiquidStack** is a fluid name: `<liquid:fluidName:amount>`
+
 ### Knapping
 
 Types
